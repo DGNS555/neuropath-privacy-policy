@@ -27,7 +27,7 @@ footer{margin-top:64px;color:var(--mute);font-size:13px}
 
 <section id="ja" lang="ja">
 <h1>NeuroPath プライバシーポリシー</h1>
-<p class="meta">制定日：2026年12月12日<br>運営者：RS Digital Works（RS Creative Studio）</p>
+<p class="meta">制定日：2026年12月12日<br>最終改定日：2026年12月22日<br>運営者：RS Digital Works（RS Creative Studio）</p>
 
 <p>RS Digital Works（以下「当方」）は、Android アプリ「NeuroPath」（以下「本アプリ」）における利用者の情報の取り扱いについて、以下のとおり定めます。</p>
 
@@ -37,19 +37,21 @@ footer{margin-top:64px;color:var(--mute);font-size:13px}
 <h2>2. 端末内に保存される情報</h2>
 <p>本アプリは、学習を続けやすくするために、次の情報を利用者の端末内だけに保存します。これらの情報が当方に送信されることはありません。</p>
 <ul>
-<li>レッスンの進捗（クリアしたレッスン、クイズの得点と最高得点）</li>
+<li>レッスンの進捗（完了したレッスン、クイズの得点と最高得点）</li>
 <li>学習した日付（連続学習日数の表示に使います）</li>
 <li>表示言語の設定（日本語・英語）</li>
+<li>進捗を失わないための予備のデータ：進捗の予備のコピー（バックアップ）、旧形式（v0.5.2）で保存された進捗、読み取れなかったデータを別の場所に残した退避データ</li>
 </ul>
-<p>これらの情報は、アプリ内の「進捗をリセット」で削除できます。アプリをアンインストールした場合も削除されます。</p>
-<p>Android の自動バックアップ機能が有効になっている場合、これらのデータが利用者自身の Google アカウントにバックアップされることがあります。このバックアップは Google が利用者のアカウント内で管理するもので、当方がアクセスすることはできません。</p>
+<p>アプリ内の「進捗をリセット」を使うと、学習の進捗（得点・最高得点・完了状態・学習日）と、予備のコピー・旧形式の進捗・退避データを消去します。リセットが終わると、元の進捗には戻せません。表示言語の設定は残ります。<br>アプリをアンインストールすると、端末内のこれらの情報はすべて削除されます。</p>
+<p>Android の自動バックアップ機能が有効になっている場合、これらのデータが利用者自身の Google アカウントにバックアップされ、機種変更などの際に復元されることがあります。このバックアップは Google が利用者のアカウント内で管理するもので、当方がアクセスすることはできません。</p>
 
-<h2>3. 外部サービスの利用</h2>
-<p>本アプリは、外部のサーバーと通信しません。画面の表示に使うフォント（Google Fonts で配布されているフォント）も、アプリの中に同梱しています。</p>
+<h2>3. 外部との通信</h2>
+<p>本アプリは、学習中に外部のサーバーと通信しません。画面の表示に使うフォント（Google Fonts で配布されているフォント）も、アプリの中に同梱しています。</p>
+<p>アプリ内の「プライバシーポリシー」のリンクを利用者がタップしたときだけ、端末のブラウザでこのページ（GitHub Pages で公開）が開きます。この通信はブラウザが行うもので、通常の Web ページの閲覧と同様に、IP アドレスなどの技術的な情報が GitHub に送られます。GitHub による情報の取り扱いについては、GitHub のプライバシーに関する説明をご確認ください。</p>
 <p>本アプリには、広告、アクセス解析、クラッシュレポートなどを目的とした外部サービスは組み込まれていません。</p>
 
-<h2>4. 権限</h2>
-<p>本アプリは、カメラ、マイク、位置情報、連絡先、ストレージなどの権限を使いません。</p>
+<h2>4. 権限と端末の機能</h2>
+<p>本アプリは、カメラ、マイク、位置情報、連絡先、ストレージなどの権限を使いません。<br>アプリの基盤（Capacitor）の標準設定として、インターネット接続の権限が宣言されていますが、本アプリ自身はこの権限を使って通信しません。また、基盤の標準設定にファイル共有のための仕組み（FileProvider）が含まれていますが、本アプリはこれを使ってファイルを共有しません。<br>レッスンの例文の「コピー」ボタンを押したときだけ、例文をクリップボードに書き込みます。クリップボードの内容を読み取ることはありません。</p>
 
 <h2>5. 第三者への提供</h2>
 <p>当方は利用者の個人情報を収集しないため、第三者に提供することもありません。</p>
@@ -67,7 +69,7 @@ footer{margin-top:64px;color:var(--mute);font-size:13px}
 
 <section id="en" lang="en">
 <h1>NeuroPath Privacy Policy</h1>
-<p class="meta">Effective date: December 12, 2026<br>Operator: RS Digital Works (RS Creative Studio)</p>
+<p class="meta">Effective date: December 12, 2026<br>Last updated: December 22, 2026<br>Operator: RS Digital Works (RS Creative Studio)</p>
 
 <p>This Privacy Policy explains how RS Digital Works ("we") handles information in the Android app "NeuroPath" (the "App").</p>
 
@@ -77,19 +79,21 @@ footer{margin-top:64px;color:var(--mute);font-size:13px}
 <h2>2. Information stored on your device</h2>
 <p>To help you continue learning, the App stores the following information only on your device. This information is never sent to us.</p>
 <ul>
-<li>Lesson progress (cleared lessons, quiz scores and best scores)</li>
+<li>Lesson progress (completed lessons, quiz scores and best scores)</li>
 <li>Dates you studied (used to show your learning streak)</li>
 <li>Your display language setting (Japanese or English)</li>
+<li>Data kept so that progress is not lost: a backup copy of your progress, progress saved in the old format (v0.5.2), and data that could not be read, kept separately</li>
 </ul>
-<p>You can delete this information at any time with "Reset progress" in the App. It is also deleted when you uninstall the App.</p>
-<p>If Android's automatic backup is turned on, this data may be backed up to your own Google account. Google manages this backup within your account, and we cannot access it.</p>
+<p>"Reset progress" in the App erases your progress (scores, best scores, completed lessons and study days), the backup copy, old-format progress and separately kept data. After the reset, your previous progress cannot be brought back. Your language setting is kept.<br>Uninstalling the App deletes all of this information from your device.</p>
+<p>If Android's automatic backup is turned on, this data may be backed up to your own Google account and restored, for example when you move to a new device. Google manages this backup within your account, and we cannot access it.</p>
 
-<h2>3. Third-party services</h2>
-<p>The App does not communicate with any external server. The fonts used for its display (fonts distributed through Google Fonts) are bundled inside the App.</p>
+<h2>3. Communication</h2>
+<p>The App does not communicate with any external server while you study. The fonts used for its display (fonts distributed through Google Fonts) are bundled inside the App.</p>
+<p>Only when you tap the "Privacy policy" link in the App does your device's browser open this page (published on GitHub Pages). This connection is made by the browser and, as with viewing any web page, technical information such as your IP address is sent to GitHub. For how GitHub handles this information, please see GitHub's privacy statement.</p>
 <p>The App does not include any third-party services for advertising, analytics, or crash reporting.</p>
 
-<h2>4. Permissions</h2>
-<p>The App does not use the camera, microphone, location, contacts, or storage permissions.</p>
+<h2>4. Permissions and device features</h2>
+<p>The App does not use the camera, microphone, location, contacts, or storage permissions.<br>The internet permission is declared as part of the default setup of the App's framework (Capacitor), but the App itself does not use it to communicate. The framework's default setup also includes a file-sharing component (FileProvider), but the App does not use it to share files.<br>Only when you press a "Copy" button on a lesson example does the App write that example to the clipboard. The App never reads the clipboard.</p>
 
 <h2>5. Sharing with third parties</h2>
 <p>Because we do not collect personal information, we do not share it with any third party.</p>
